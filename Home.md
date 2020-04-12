@@ -7,6 +7,11 @@ One of the most challenging aspects of learning this software is getting familia
 ## Technologies Used
 * .Net Core 3.1
 * MVC .Net Core 3.1
+* Sqlite
+* Dapper
 
 ## Requirements
 * Visual Studio 2019
+
+## Recommended 
+* SQLite DB Browser
