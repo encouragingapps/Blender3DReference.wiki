@@ -5,10 +5,10 @@
 
 One of the most challenging aspects of learning this software is getting familiar with the myriad of commands that are available.  This web app provides a quick reference guide as well as walkthroughs on common tasks that are frequently performed.
 
-##Menu Navigation Screen
+## Menu Navigation Screen
 ![](https://github.com/encouragingapps/Blender3DReference/blob/master/BlenderReference.Web/WikiPages/WikiMenu.PNG)
 
-##Walkthrough Screen
+## Walkthrough Screen
 ![](https://github.com/encouragingapps/Blender3DReference/blob/master/BlenderReference.Web/WikiPages/WikiWalkthrough.PNG)
 
 ## Technologies Used
