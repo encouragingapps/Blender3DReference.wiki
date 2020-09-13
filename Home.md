@@ -7,6 +7,7 @@ One of the most challenging aspects of learning this software is getting familia
 
 ![](https://github.com/encouragingapps/Blender3DReference/blob/master/BlenderReference.Web/WikiPages/WikiMenu.PNG)
 
+https://github.com/encouragingapps/Blender3DReference/blob/master/BlenderReference.Web/WikiPages/WikiWalkthrough.PNG
 
 ## Technologies Used
 * .Net Core 3.1
