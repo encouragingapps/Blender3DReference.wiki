@@ -1,5 +1,5 @@
 <p align="center">
-[](https://github.com/encouragingapps/Blender3DReference/blob/master/BlenderReference.Web/wwwroot/images/banana.png)
+![](https://github.com/encouragingapps/Blender3DReference/blob/master/BlenderReference.Web/wwwroot/images/banana.png)
 </p>
 # Welcome to the Blender 3D - Reference Project (Cheat sheet)
 
