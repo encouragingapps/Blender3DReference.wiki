@@ -1,4 +1,4 @@
-![](https://github.com/encouragingapps/Blender3DReference/blob/master/BlenderReference.Web/wwwroot/images/banana.png)
+<center>![](https://github.com/encouragingapps/Blender3DReference/blob/master/BlenderReference.Web/wwwroot/images/banana.png)</center>
 
 # Welcome to the Blender 3D - Reference Project (Cheat sheet)
 
