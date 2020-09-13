@@ -1,6 +1,6 @@
-<p align="center">
+
 ![](https://github.com/encouragingapps/Blender3DReference/blob/master/BlenderReference.Web/wwwroot/images/banana.png)
-</p>
+
 # Welcome to the Blender 3D - Reference Project (Cheat sheet)
 
 One of the most challenging aspects of learning this software is getting familiar with the myriad of commands that are available.  This app provides a quick reference guide as well as walkthroughs on common tasks that are frequently performed.
